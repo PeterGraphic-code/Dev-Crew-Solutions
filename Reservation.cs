@@ -48,28 +48,5 @@ public class Reservation
     {
         Console.WriteLine($"ID Réservation: {IdReservation}, Client ID: {ClientId}, Ressource: {RessourceAssociee?.Nom}, Date: {DateReservation}, Statut: {Statut}");
     }
-
-   public void AfficherReservation()
-{
-    Console.WriteLine("=====================================");
-    Console.WriteLine("        RÉCAPITULATIF DE RÉSERVATION   ");
-    Console.WriteLine("=====================================\n");
-
-    Console.WriteLine("Ressource");
-    Console.WriteLine("---------");
-    Console.WriteLine($"Nom         : {this.Ressource.Nom}");
-    Console.WriteLine($"Disponible  : {(this.Ressource.EstDisponible ? "Oui" : "Non")}\n");
-
-    Console.WriteLine("Client");
-    Console.WriteLine("------");
-    Console.WriteLine($"Nom   : {this.Clients.Nom}");
-    Console.WriteLine($"Email : {this.Clients.Email}\n");
-
-    Console.WriteLine("Réservation");
-    Console.WriteLine("-----------");
-    Console.WriteLine($"Date   : {this.DateReservation:dd MMMM yyyy}");
-    Console.WriteLine($"Statut : {this.Statut}");
-}
-
-
+    
 }
