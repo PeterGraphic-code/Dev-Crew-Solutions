@@ -53,7 +53,7 @@ CodeCoverage/
 TestResult.xml
 nunit-*.xml
 # Visual Studio
-.vs\
+.vs/
 *.user
 *.suo
 *.cache
