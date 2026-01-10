@@ -9,7 +9,7 @@ class Program
         Reservation reservation1 = new Reservation(1, client1.Id, ressource, DateTime.Now, "En attente");
         GestionReservation gestionReservation = new GestionReservation();
         reservation1.ConfirmerReservation();
-        reservation1.AfficherReservation();
+        // reservation.AfficherInfo();
         gestionReservation.AjouterReservation(reservation1);
         gestionReservation.AfficherToutesReservations();
         gestionReservation.SupprimerReservation(reservation1.IdReservation);
